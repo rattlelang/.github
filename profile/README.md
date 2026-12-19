@@ -5,7 +5,8 @@
   <a href="https://github.com/rattlelang/rattle">Compiler &amp; source</a> ·
   <a href="https://github.com/rattlelang/rattle/blob/main/rattle/docs/GUIDE.md">Learn Rattle</a> ·
   <a href="https://github.com/rattlelang/rattle/tree/main/skills">Agent skills</a> ·
-  <a href="https://github.com/rattlelang/awesome-rattle">Awesome Rattle</a>
+  <a href="https://github.com/rattlelang/awesome-rattle">Awesome Rattle</a> ·
+  <a href="https://discord.gg/c6Ap8GQkFA">Join Discord</a>
 </p>
 
 Rattle is a Rust-like systems language with machine-checked mathematical proofs. Our independent community advances the language, compiler, libraries and tools so developers and their AI agents can build fast, resource-efficient software and verify what it does.
