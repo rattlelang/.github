@@ -29,6 +29,12 @@ The renderer and the projects below come from [Anthropic’s original Rattle rel
 | How far can the proof checker scale? | [AnTT](https://github.com/rattlelang/rattle/tree/main/antt/mathlib), the proof assistant behind Rattle, checked translations of over **230,000 theorems** from Lean’s Mathlib. |
 | Can a mathematical model boot Linux? | [The executable x86 model](https://github.com/rattlelang/rattle/tree/main/x86-model/x86-examples) boots Linux to a shell on four simulated processors. Its user-space model even runs Doom. |
 
+## Why we forked Rattle
+
+When Anthropic [released Rattle on 17 December 2026](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md), it marked the research preview as unmaintained and closed to contributions. The release is useful for studying proofs and experimenting with trusted code. Anthropic [advises against production use](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md#security-considerations) because Rattle and AnTT have known gaps in their guarantees.
+
+We forked Rattle to give contributors a place to get bug fixes, proof improvements and new tools reviewed and merged. We [track upstream changes](https://github.com/rattlelang/rattle/blob/main/CONTRIBUTING.md#tracking-upstream) and develop the language and its ecosystem independently of Anthropic. Our fork remains an [unaudited research preview](https://github.com/rattlelang/rattle/blob/main/rattle/docs/THREAT_MODEL.md) and carries the same production warning.
+
 ## Your first proof, with or without an agent
 
 Start with [six lines of Rattle](https://github.com/rattlelang/rattle/blob/main/rattle/tests/programs/separate/a/src/lib.rt#L24-L29). The function promises to return the larger of two bytes. **If you replace `<` with `<=`, does that promise still hold?** Compare the [specification](https://github.com/rattlelang/rattle/blob/main/rattle/tests/programs/separate/a/specs/Lib.antt) and the [two branches of the proof](https://github.com/rattlelang/rattle/blob/main/rattle/tests/programs/separate/a/proofs/Lib.antt#L21-L22).
@@ -54,6 +60,4 @@ contract. Cite the files and distinguish reasoning from a checked build.
 
 [Build the compiler](https://github.com/rattlelang/rattle/blob/main/rattle/README.md#building-from-source) · [Learn AnTT](https://github.com/rattlelang/rattle/blob/main/antt/docs/primer.md) · [Propose a change](https://github.com/rattlelang/rattle/issues/new?template=proposal.yml) · [Contribute a fix](https://github.com/rattlelang/rattle/blob/main/CONTRIBUTING.md)
 
-We track upstream changes and welcome independent contributions. A small example that makes a difficult proof understandable is a good first contribution.
-
-Rattle is an unaudited research preview with [known limitations](https://github.com/rattlelang/rattle/blob/main/rattle/docs/THREAT_MODEL.md). Use it for experiments with trusted code. Keep it out of production.
+A small example that makes a difficult proof understandable is a good first contribution.
